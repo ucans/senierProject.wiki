@@ -14,7 +14,7 @@ It's a rather difficult project, but we did it.
 **BUILDING MODEL**
 *******
 
-**1. Using LaTex**
+**1. LaTex**
 
 When an equation image is introduced using latex, it is converted into a latex format and rendered so that a clean equation image can be obtained.
 
