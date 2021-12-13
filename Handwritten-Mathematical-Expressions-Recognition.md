@@ -20,7 +20,8 @@ When an equation image is introduced using latex, it is converted into a latex f
 
 We bring images provided by this site [(Online Latex Equation Editor - Sciweavers)](http://www.sciweavers.org/free-online-latex-equation-editor)
 
- `self.mode = 0 
+```python
+self.mode = 0 
         print(self.mode)
     
         image=pag.screenshot(region=(self.x1, self.y1+28, capture_width, capture_height))       
@@ -50,9 +51,11 @@ We bring images provided by this site [(Online Latex Equation Editor - Sciweaver
         
         img = urllib.request.urlopen(url).read()
 
-        pixmap = QPixmap()`
+        pixmap = QPixmap()
+```
 
-It outputs latex phrases as clean image files.
+
+-> It outputs latex phrases as clean image files.
 Convert the handwritten image into a latex format with the model learned and output it back to a mathematical image.
 
 **BUILDING THE WEB SERVER (FLASK APP)**
