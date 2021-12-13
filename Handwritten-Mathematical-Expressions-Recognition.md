@@ -14,9 +14,7 @@ It's a rather difficult project, but we did it.
 **BUILDING MODEL**
 *******
 
-**1. LaTex**
-
-When an equation image is introduced using latex, it is converted into a latex format and rendered so that a clean equation image can be obtained.
+When an equation image is introduced using **latex**, it is converted into a latex format and rendered so that a clean equation image can be obtained.
 
 We bring images provided by this site [(Online Latex Equation Editor - Sciweavers)](http://www.sciweavers.org/free-online-latex-equation-editor)
 
@@ -53,6 +51,8 @@ self.mode = 0
 
         pixmap = QPixmap()
 ```
+![image](https://user-images.githubusercontent.com/76080523/145786766-a9b52a9a-58b3-42ed-8089-94c94f453302.png)
+![image](https://user-images.githubusercontent.com/76080523/145786802-f1ae5108-8889-4c83-b136-ede1a68fc8cc.png)
 
 
 -> It outputs latex phrases as clean image files.
