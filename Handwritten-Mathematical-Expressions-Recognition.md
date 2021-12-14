@@ -75,5 +75,5 @@ Convert the handwritten image into a latex format with the model learned and out
 
 **HOW TO RUN WEB SERVER**
 
-1. Make folder(name = 'uploads', predicts')
+1. Make folder(name = 'uploads', 'predicts')
 2. Run app.py
