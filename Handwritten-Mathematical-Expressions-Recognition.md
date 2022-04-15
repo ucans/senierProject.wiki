@@ -11,6 +11,11 @@ It's a rather difficult project, but we did it.
 * Building **training model** and **math recognition model**.
 * Making a **Web Flask application** so user can upload the images and perform recognition.
 
+### **Installation Environment**
+***
+* Python 3.6 - OpenCV, FLASK
+* Raspberry Pi 4
+
 ### **BUILDING MODELS**
 ***
 
