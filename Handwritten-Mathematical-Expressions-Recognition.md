@@ -1,26 +1,26 @@
 Welcome to the senierProject wiki!
 
-**1. Handwritten Mathematical Expressions Recognition**
+### **1. Handwritten Mathematical Expressions Recognition**
      
 Our project takes pictures of handwritten expressions and makes them automatically recognized. 
 A web server was created to build math recognition function project.
 It's a rather difficult project, but we did it.
 
-**2. Project goal**
+### **2. Project goal**
 
 * Building **training model** and **math recognition model**.
 * Making a **Web Flask application** so user can upload the images and perform recognition.
 
-**BUILDING MODEL**
-*******
+### **BUILDING MODELS**
+***
 
-**1. Dataset**
+### **1. Dataset**
 
 [Aida Calculus Math Handwriting Recognition Dataset | Kaggle](https://www.kaggle.com/aidapearson/ocr-data)
 
 -> It contains contain 100,000 formula image and latex 
 
-**2. LaTex**
+### **2. LaTex**
 
 When an equation image is introduced using **latex**, it is converted into a latex format and rendered so that a clean equation image can be obtained.
 
@@ -67,13 +67,31 @@ self.mode = 0
 Convert the handwritten image into a latex format with the model learned and output it back to a mathematical image.
 
 
-**BUILDING THE WEB SERVER (FLASK APP)**
+### **BUILDING THE WEB SERVER (FLASK APP)**
 ***
 ![image](https://user-images.githubusercontent.com/76080523/145774275-e2bbd6d7-3447-41e3-8783-ceb626fe6346.png)
 
 <img width="781" alt="제목 없음33" src="https://user-images.githubusercontent.com/76080523/145952322-ad1fc1ea-66eb-49fb-a984-a3b6e4b87b2e.png">
 
-**HOW TO RUN WEB SERVER**
+### **How to run the Flask App locally**
+```
+virtualenv env
+source env/bin/activate
+
+# For window
+set FLASK_APP=app.py
+set FLASK_ENV=development
+export FLASK_DEBUG=1
+flask run
+
+# For Ubuntu
+export FLASK_APP=app.py
+export FLASK_ENV=development
+export FLASK_DEBUG=1
+flask run
+```
+
+### **HOW TO RUN WEB SERVER**
 
 1. Make folder(name = 'uploads', 'predicts')
 2. Run app.py
