@@ -1,5 +1,9 @@
 Welcome to the senierProject wiki!
 
+Team Members
+
+201635803 Kim Beom Seok
+
 201735850 Ahn Jeong Woo
                                          
 201834952 Jeong Su Yeon
