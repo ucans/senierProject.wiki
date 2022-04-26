@@ -39,3 +39,5 @@ self.mode = 0
 ```
 ![image](https://user-images.githubusercontent.com/76080523/145786766-a9b52a9a-58b3-42ed-8089-94c94f453302.png)
 ![image](https://user-images.githubusercontent.com/76080523/145786802-f1ae5108-8889-4c83-b136-ede1a68fc8cc.png)
+
+-> It outputs latex phrases as clean image files. Convert the handwritten image into a latex format with the model learned and output it back to a mathematical image.
