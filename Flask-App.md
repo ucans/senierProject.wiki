@@ -5,7 +5,6 @@
 
 ### **How to run the Flask App locally**
 ```
-```
 virtualenv env
 source env/bin/activate
 
