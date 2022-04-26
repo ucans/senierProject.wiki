@@ -1,3 +1,4 @@
+We use Flask App to build the web server
 
 ![image](https://user-images.githubusercontent.com/76080523/145774275-e2bbd6d7-3447-41e3-8783-ceb626fe6346.png)
 
