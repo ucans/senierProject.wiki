@@ -1,1 +1,0 @@
-"C:\Users\82103\Desktop\제목 없음.png"
