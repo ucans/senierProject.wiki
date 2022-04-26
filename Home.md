@@ -1,6 +1,6 @@
 Welcome to the senierProject wiki!
 
-Team Members
+## Team Members
 
 201635803 Kim Beom Seok
 
