@@ -97,6 +97,7 @@ flask run
 ```
 
 ### **HOW TO RUN WEB SERVER**
-
+```
 1. Make folder(name = 'uploads', 'predicts')
 2. Run app.py
+```
