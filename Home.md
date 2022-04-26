@@ -2,7 +2,6 @@ Welcome to the senierProject wiki!
 
 201735850 Ahn Jeong Woo                                         
 201834952 Jeong Su Yeon
-
 201935031 Kim Su Gyeong
 
 ### **1. Handwritten Mathematical Expressions Recognition**
