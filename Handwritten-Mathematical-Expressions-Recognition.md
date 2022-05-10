@@ -94,7 +94,7 @@ self.mode = 0
 
 ## Training
 
-Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code
+Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code (https://paperswithcode.com/sota/scene-text-recognition-on-icdar2013)
 
 Using aster.pth model
 
