@@ -23,7 +23,9 @@ It's a rather difficult project, but we did it.
 
 ## Demo
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/76080523/167580634-fcf842fd-59e3-45ea-9d73-fde2b2af2631.gif)
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/76080523/167655598-aa748900-6ccc-4503-8563-bd14cee8af9e.gif)
+
+
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76080523/167580725-552d9b57-c749-4fcc-9722-4ca7b9c01bd3.gif)
 
 ## Dataset
