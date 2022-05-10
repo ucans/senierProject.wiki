@@ -2,13 +2,13 @@ Welcome to the senierProject wiki!
 
 ## Team Members
 
-201635803 Kim Beom Seok
+Kim Beom Seok (Gachon University - Software)
 
-201735850 Ahn Jeong Woo
+201735850 Ahn Jeong Woo (Gachon University - Software)
                                          
-201834952 Jeong Su Yeon
+201834952 Jeong Su Yeon (Gachon University - Software)
 
-201935031 Kim Su Gyeong
+201935031 Kim Su Gyeong (Gachon University - Software)
 
 ## 1. Handwritten Mathematical Expressions Recognition
      
