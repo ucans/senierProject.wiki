@@ -140,6 +140,8 @@ flask run
 1. Make folder(name = 'uploads', 'predicts')
 
 2. Run app.py
+
+3. Access the link that appears on the console
 ```
 
 ## Presentation
