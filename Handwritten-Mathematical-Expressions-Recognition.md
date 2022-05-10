@@ -32,7 +32,7 @@ It's a rather difficult project, but we did it.
 ## Dataset
 
 Handwritten math symbols dataset | Kaggle 
-(https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols)
+[https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols]
 
 -> It contains contain 100,000 formula image and latex
 
@@ -96,7 +96,7 @@ self.mode = 0
 
 Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code 
 
-(https://paperswithcode.com/sota/scene-text-recognition-on-icdar2013)
+[https://paperswithcode.com/sota/scene-text-recognition-on-icdar2013]
 
 Using aster.pth model
 
