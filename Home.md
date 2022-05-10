@@ -4,11 +4,11 @@ Welcome to the senierProject wiki!
 
 Kim Beom Seok (Gachon University - Software)
 
-201735850 Ahn Jeong Woo (Gachon University - Software)
+Ahn Jeong Woo (Gachon University - Software)
                                          
-201834952 Jeong Su Yeon (Gachon University - Software)
+Jeong Su Yeon (Gachon University - Software)
 
-201935031 Kim Su Gyeong (Gachon University - Software)
+Kim Su Gyeong (Gachon University - Software)
 
 ## 1. Handwritten Mathematical Expressions Recognition
      
