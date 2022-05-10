@@ -29,7 +29,7 @@ It's a rather difficult project, but we did it.
 ## Dataset
 
 Handwritten math symbols dataset | Kaggle 
-https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols
+(https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols)
 
 -> It contains contain 100,000 formula image and latex
 
