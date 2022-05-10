@@ -86,3 +86,16 @@ self.mode = 0
 ## Installation Environment
 
 * Python 3.6 - OpenCV, FLASK
+
+## Training
+
+Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code
+
+Using aster.pth model
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/76080523/165270626-983b646a-089c-489c-a06a-c018ed2e25e2.png">
+
+
+Train the 0-9 and high school-level mathematical symbols
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/76080523/165268926-73ebb9ba-4519-4fe9-99ca-af3d02884e41.png">
