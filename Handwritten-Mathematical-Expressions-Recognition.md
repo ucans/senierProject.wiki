@@ -134,7 +134,7 @@ flask run
 ```
 ## How To Run Web Server
 
-<img width="653" alt="사진수정1" src="https://user-images.githubusercontent.com/76080523/169691134-37b8dd24-c0ba-4a8d-956c-f72ce80acc6d.png">
+<img width="653" alt="사진수정1" src="https://user-images.githubusercontent.com/76080523/169691175-cd066c2c-220c-4a4e-b2ff-6f77fc2397ed.png">
 <img width="395" alt="제목 없음3" src="https://user-images.githubusercontent.com/76080523/167657950-480a15e5-f91a-429b-9153-da0a22fe360f.png">
 
 
