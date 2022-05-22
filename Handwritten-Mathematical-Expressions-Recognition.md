@@ -113,7 +113,7 @@ We use Flask App to build the web server
 
 ![image](https://user-images.githubusercontent.com/76080523/145774275-e2bbd6d7-3447-41e3-8783-ceb626fe6346.png)
 
-<img width="670" alt="사진수정" src="https://user-images.githubusercontent.com/76080523/169690959-6ddcb516-df03-42e5-8dc7-2d3fd70b8c27.png">
+<img width="690" alt="사진수정" src="https://user-images.githubusercontent.com/76080523/169690959-6ddcb516-df03-42e5-8dc7-2d3fd70b8c27.png">
 
 ### **How to run the Flask App locally**
 ```
