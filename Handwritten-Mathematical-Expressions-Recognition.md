@@ -1,4 +1,4 @@
-Welcome to the senierProject wiki!
+Welcome to the SenierProject wiki!
 
 ## Team Members
 
