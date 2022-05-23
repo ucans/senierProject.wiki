@@ -6,7 +6,7 @@ Kim Beom Seok (Gachon University - Software)
 
 Ahn Jeong Woo (Gachon University - Software)
                                          
-Jeong Su Yeon (Gachon University - Software)
+Chung Su Yeon (Gachon University - Software)
 
 Kim Su Gyeong (Gachon University - Software)
 
