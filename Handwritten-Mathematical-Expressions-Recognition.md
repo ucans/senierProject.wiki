@@ -115,14 +115,19 @@ train_set : 40000, val_set : 4000, test_set : 2000
 
 * Before training
 
-test_accuracy : 
+test_accuracy : 0.9693
 
 
 * After training
 
 learning rate=5e-4, epoch=20, batch=16
 
-test_accuracy :
+...
+
+![image_1](https://user-images.githubusercontent.com/84490836/169929918-e55beb7b-d9f7-49fb-a5ea-1429fab96189.png)
+
+
+test_accuracy : 0.9823
 
 
 
