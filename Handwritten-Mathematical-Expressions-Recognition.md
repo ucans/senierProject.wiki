@@ -118,12 +118,12 @@ train_set : 40000, val_set : 4000, test_set : 2000
 
 * Before training
 
-test_accuracy : 0.9693
+test_accuracy : 0.9656
 
 
 * After training
 
-learning rate=5e-4, epoch=20, batch=16
+learning rate=5e-3, epoch=20, batch=16
 
 ...
 
