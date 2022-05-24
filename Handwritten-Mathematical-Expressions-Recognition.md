@@ -110,6 +110,9 @@ Recognize numbers, math symbols, and characters
 
 add training data 0-9,+,-,*,/,a~z
 
+Handwritten math symbols dataset | Kaggle 
+(https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols)
+
 train_set : 40000, val_set : 4000, test_set : 2000
 
 
@@ -132,7 +135,7 @@ test_accuracy : 0.9823
 
 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/76080523/165268926-73ebb9ba-4519-4fe9-99ca-af3d02884e41.png">
+
 
 ## Flask App
 
