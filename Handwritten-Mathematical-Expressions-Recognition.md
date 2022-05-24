@@ -108,7 +108,18 @@ Recognize numbers, math symbols, and characters
 
 
 
-Train the 0-9 and high school-level mathematical symbols
+add training data 0-9,+,-,*,/,a~z
+
+train_set : 40000, val_set : 4000, test_set : 2000
+
+before training
+test_accuracy : 
+
+after training
+learning rate=5e-4, epoch=20, batch=16
+
+
+
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/76080523/165268926-73ebb9ba-4519-4fe9-99ca-af3d02884e41.png">
 
