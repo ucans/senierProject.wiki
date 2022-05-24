@@ -23,6 +23,7 @@ It's a rather difficult project, but we did it.
 
 ## System Diagram
 
+When an equation image is introduced using latex, it is converted into a **latex format** and rendered so that a clean equation image can be obtained.
 <img width="995" alt="system diagram" src="https://user-images.githubusercontent.com/76080523/170022542-eca3f575-f276-44bb-92b1-978eb25bb6f7.png">
 
 
@@ -46,11 +47,6 @@ Handwritten math symbols dataset | Kaggle
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/76080523/165264064-36f3d1e3-750c-4773-b83d-4bf2e3c65334.png">
 
 ## LaTex
-
-When an equation image is introduced using **latex**, it is converted into a latex format and rendered so that a clean equation image can be obtained.
-
-
-![image](https://user-images.githubusercontent.com/76080523/167590999-90edf3db-9dad-4ccb-8528-5f4e44f53b1b.png)
 
 
 We bring images provided by this site [(Online Latex Equation Editor - Sciweavers)](http://www.sciweavers.org/free-online-latex-equation-editor)
