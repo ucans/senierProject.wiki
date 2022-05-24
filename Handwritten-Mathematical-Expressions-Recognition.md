@@ -24,6 +24,7 @@ It's a rather difficult project, but we did it.
 ## System Diagram
 
 When an equation image is introduced using latex, it is converted into a **latex format** and rendered so that a clean equation image can be obtained.
+
 <img width="995" alt="system diagram" src="https://user-images.githubusercontent.com/76080523/170022542-eca3f575-f276-44bb-92b1-978eb25bb6f7.png">
 
 
