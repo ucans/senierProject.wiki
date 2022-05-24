@@ -21,6 +21,11 @@ It's a rather difficult project, but we did it.
 * Building **training model** and **math recognition model**.
 * Making a **Web Flask application** so user can upload the images and perform recognition.
 
+## System Diagram
+
+<img width="995" alt="system diagram" src="https://user-images.githubusercontent.com/76080523/170022542-eca3f575-f276-44bb-92b1-978eb25bb6f7.png">
+
+
 ## Demo
 
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/76080523/167655598-aa748900-6ccc-4503-8563-bd14cee8af9e.gif)
