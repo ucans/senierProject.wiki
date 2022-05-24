@@ -101,7 +101,9 @@ Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code
 Using aster.pth model
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/76080523/165270626-983b646a-089c-489c-a06a-c018ed2e25e2.png">
+
 Recognize numbers, math symbols, and characters
+
 ![image_0](https://user-images.githubusercontent.com/84490836/169922749-07eca8ac-8d99-4a7f-8d17-72bd0a0e1e57.png)
 
 
