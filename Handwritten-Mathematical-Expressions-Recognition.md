@@ -113,12 +113,12 @@ add training data 0-9,+,-,*,/,a~z
 train_set : 40000, val_set : 4000, test_set : 2000
 
 
-before training
+* Before training
 
 test_accuracy : 
 
 
-after training
+* After training
 
 learning rate=5e-4, epoch=20, batch=16
 
