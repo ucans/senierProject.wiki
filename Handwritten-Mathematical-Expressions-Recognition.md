@@ -83,8 +83,12 @@ ResNet
 
 
 
+- **train result**
 
-- **graph**
+![image](https://user-images.githubusercontent.com/84490836/171451205-113224db-2680-42ed-b1a7-10c039637616.png)
+
+
+**graph**
 
 ![image](https://user-images.githubusercontent.com/84490836/171447575-bcfa317d-0297-4d3d-9065-a36bffb9b61b.png)
 
