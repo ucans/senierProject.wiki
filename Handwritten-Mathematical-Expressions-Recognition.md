@@ -74,7 +74,7 @@ batch_size: 64    num_epochs: 50    optimizer: 'Adam'    lr: 5e-4
 
 **network**
 -ResNet
-<img width="995" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
+<img width="995" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
 
 
 
