@@ -48,10 +48,6 @@ Handwritten math symbols dataset | Kaggle
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/76080523/165264064-36f3d1e3-750c-4773-b83d-4bf2e3c65334.png">
 
 
-## Installation Environment
-
-* Python 3.6 - OpenCV, FLASK
-
 ## Training
 
 Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code 
@@ -93,7 +89,9 @@ learning rate=5e-3, epoch=20, batch=16
 test_accuracy : 0.9823
 
 
+## Installation Environment
 
+* Python 3.6 - OpenCV, FLASK
 
 
 
