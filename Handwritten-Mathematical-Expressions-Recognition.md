@@ -41,22 +41,22 @@ download dataset
 
 https://prod-aistages-public.s3.ap-northeast-2.amazonaws.com/app/Competitions/000043/data/train_dataset.zip
  
-**dataset**
-- **images folder**
+- **Train dataset**
+**images folder**
 
 involve 100000 formula images
 
 ![image](https://user-images.githubusercontent.com/84490836/171439517-4c358bce-eb58-49c9-87e0-a97550cdb843.png)
 
 
-- **gt.txt**
+**gt.txt**
 
 latex information according to each formula images
 
 ![image](https://user-images.githubusercontent.com/84490836/171440233-57fa5acc-f8bd-4915-96f7-d11f2ed83e5d.png)
 
 
-- **tokens.txt**
+**tokens.txt**
 
 involve 243 symbols used in math
 
@@ -67,7 +67,7 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 
 ## Training
-**train dataset** : 40000, **validation dataset** : 10000
+**train dataset** : 40000 images, **validation dataset** : 10000 images
 
 **batch_size**: 64, **num_epochs**: 50, **optimizer**: 'Adam', **lr**: 5e-4
 
@@ -99,7 +99,9 @@ ResNet
 ![image](https://user-images.githubusercontent.com/84490836/171447699-6b2a3a95-13aa-4bd9-9dc1-8ddbff283b9f.png)
 
 
- **test dataset** : 5000
+## **Evaluation**
+
+test dataset: 5000 images
 
 
 ## Installation Environment
