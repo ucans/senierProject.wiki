@@ -41,7 +41,7 @@ download dataset
 
 https://prod-aistages-public.s3.ap-northeast-2.amazonaws.com/app/Competitions/000043/data/train_dataset.zip
  
-**trained_dataset**
+**dataset**
 - **images folder**
 
 involve 100000 formula images
@@ -67,19 +67,16 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 
 ## Training
-train dataset : 40000
-validation dataset : 10000
-test dataset : 5000
+**train dataset** : 40000   **validation dataset** : 10000   **test dataset** : 5000
 
 
-batch_size: 64
-num_epochs: 50
-optimizer: 'Adam'
-lr: 5e-4
+batch_size: 64    num_epochs: 50    optimizer: 'Adam'    lr: 5e-4
 
 **network**
 -ResNet
-![image](https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png)
+<img width="995" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
+
+
 
 
 -graph
