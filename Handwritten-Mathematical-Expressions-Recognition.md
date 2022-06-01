@@ -76,7 +76,7 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 **network**
 
--ResNet
+ ResNet
 
 <img width="400" height="400" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
 
@@ -91,15 +91,19 @@ batch_size: 64, num_epochs: 50, optimizer: 'Adam', lr: 5e-4
 * **graph**
 
 *symbol accuracy
-<img width="400" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171444034-12a73bed-a711-4851-8da9-26588946f5b4.png">
+
+![image](https://user-images.githubusercontent.com/84490836/171447575-bcfa317d-0297-4d3d-9065-a36bffb9b61b.png)
 
 
 *sentence accuracy
-<img width="400" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171444071-f0239f4f-c6be-4590-82e0-ee9d0d1d42ea.png">
+
+![image](https://user-images.githubusercontent.com/84490836/171447626-098afae8-7286-4108-b792-d56286b0107c.png)
 
 
 *loss accuracy
-<img width="400" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171444090-e6b57680-c37f-4c8f-b2be-40949bd1ba8c.png">
+
+![화면 캡처 2022-06-02 005237](https://user-images.githubusercontent.com/84490836/171447699-6b2a3a95-13aa-4bd9-9dc1-8ddbff283b9f.png)
+
 
 
 
