@@ -37,35 +37,59 @@ When an equation image is introduced using latex, it is converted into a **latex
 
 
 ## Dataset
-download DATASET
+download dataset
 
 https://prod-aistages-public.s3.ap-northeast-2.amazonaws.com/app/Competitions/000043/data/train_dataset.zip
  
 **trained_dataset**
-- images folder
+- **images folder**
 
 involve 100000 formula images
 
 ![image](https://user-images.githubusercontent.com/84490836/171439517-4c358bce-eb58-49c9-87e0-a97550cdb843.png)
 
 
-- gt.txt
+- **gt.txt**
 
 latex information according to each formula images
 
 ![image](https://user-images.githubusercontent.com/84490836/171440233-57fa5acc-f8bd-4915-96f7-d11f2ed83e5d.png)
 
 
-- tokens.txt
+- **tokens.txt**
 
 involve 243 symbols used in math
+
+ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
  
 ![image](https://user-images.githubusercontent.com/84490836/171440866-45299aa3-60bb-4c77-87da-f83cb2d92e88.png)
 
 
 ## Training
+train dataset : 40000
+validation dataset : 10000
+test dataset : 5000
 
+
+batch_size: 64
+num_epochs: 50
+optimizer: 'Adam'
+lr: 5e-4
+
+**network**
+-ResNet
+![image](https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png)
+
+
+-graph
+
+
+![image](https://user-images.githubusercontent.com/84490836/171444034-12a73bed-a711-4851-8da9-26588946f5b4.png)
+
+![image](https://user-images.githubusercontent.com/84490836/171444071-f0239f4f-c6be-4590-82e0-ee9d0d1d42ea.png)
+
+![image](https://user-images.githubusercontent.com/84490836/171444090-e6b57680-c37f-4c8f-b2be-40949bd1ba8c.png)
 
 
 
