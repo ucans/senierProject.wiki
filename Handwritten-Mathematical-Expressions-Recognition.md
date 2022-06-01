@@ -38,55 +38,12 @@ When an equation image is introduced using latex, it is converted into a **latex
 
 ## Dataset
 
-Handwritten math symbols dataset | Kaggle 
-(https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols)
 
--> It contains contain 100,000 formula image and latex
-
-
-<img width="150" alt="image" src="https://user-images.githubusercontent.com/76080523/165264016-6703deab-5245-4c93-8da9-2d466067f694.png">
-<img width="150" alt="image" src="https://user-images.githubusercontent.com/76080523/165264064-36f3d1e3-750c-4773-b83d-4bf2e3c65334.png">
 
 
 ## Training
 
-Model : ICDAR2013 Benchmark (Scene Text Recognition) | Papers With Code 
 
-(https://paperswithcode.com/sota/scene-text-recognition-on-icdar2013)
-
-Using aster.pth model
-
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/76080523/165270626-983b646a-089c-489c-a06a-c018ed2e25e2.png">
-
-Recognize numbers, math symbols, and characters
-
-![image_0](https://user-images.githubusercontent.com/84490836/169922749-07eca8ac-8d99-4a7f-8d17-72bd0a0e1e57.png)
-
-
-
-add training data 0-9,+,-,*,/,a~z
-
-Handwritten math symbols dataset | Kaggle 
-(https://www.kaggle.com/datasets/xainano/handwrittenmathsymbols)
-
-train_set : 40000, val_set : 4000, test_set : 2000
-
-
-* Before training
-
-test_accuracy : 0.9656
-
-
-* After training
-
-learning rate=5e-3, epoch=20, batch=16
-
-...
-
-![image_1](https://user-images.githubusercontent.com/84490836/169929918-e55beb7b-d9f7-49fb-a5ea-1429fab96189.png)
-
-
-test_accuracy : 0.9823
 
 
 ## Installation Environment
