@@ -67,14 +67,27 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 
 ## Training
-**train dataset** : 40000   **validation dataset** : 10000   **test dataset** : 5000
+**train dataset** : 40000 
+
+**validation dataset** : 10000 
+
+**test dataset** : 5000
 
 
-batch_size: 64    num_epochs: 50    optimizer: 'Adam'    lr: 5e-4
+batch_size: 64
+
+num_epochs: 50
+
+optimizer: 'Adam'
+
+lr: 5e-4
+
 
 **network**
+
 -ResNet
-<img width="995" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
+
+<img width="600" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
 
 
 
@@ -82,11 +95,11 @@ batch_size: 64    num_epochs: 50    optimizer: 'Adam'    lr: 5e-4
 -graph
 
 
-![image](https://user-images.githubusercontent.com/84490836/171444034-12a73bed-a711-4851-8da9-26588946f5b4.png)
+<img width="600" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171444034-12a73bed-a711-4851-8da9-26588946f5b4.png">
 
-![image](https://user-images.githubusercontent.com/84490836/171444071-f0239f4f-c6be-4590-82e0-ee9d0d1d42ea.png)
+<img width="600" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171444071-f0239f4f-c6be-4590-82e0-ee9d0d1d42ea.png">
 
-![image](https://user-images.githubusercontent.com/84490836/171444090-e6b57680-c37f-4c8f-b2be-40949bd1ba8c.png)
+<img width="600" height="500" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171444090-e6b57680-c37f-4c8f-b2be-40949bd1ba8c.png">
 
 
 
