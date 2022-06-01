@@ -76,7 +76,8 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 **network**
 
- ResNet
+
+- ResNet
 
 <img width="400" height="400" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
 
@@ -85,12 +86,13 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 
 
-batch_size: 64, num_epochs: 50, optimizer: 'Adam', lr: 5e-4
+- batch_size: 64, num_epochs: 50, optimizer: 'Adam', lr: 5e-4
+
 
 
 * **graph**
 
-*symbol accuracy
+* symbol accuracy
 
 ![image](https://user-images.githubusercontent.com/84490836/171447575-bcfa317d-0297-4d3d-9065-a36bffb9b61b.png)
 
