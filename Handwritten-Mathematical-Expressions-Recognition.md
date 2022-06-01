@@ -41,22 +41,23 @@ download dataset
 
 https://prod-aistages-public.s3.ap-northeast-2.amazonaws.com/app/Competitions/000043/data/train_dataset.zip
  
-- **Train dataset**
-**images folder**
+**Train dataset**
+
+- **images folder**
 
 involve 100000 formula images
 
 ![image](https://user-images.githubusercontent.com/84490836/171439517-4c358bce-eb58-49c9-87e0-a97550cdb843.png)
 
 
-**gt.txt**
+- **gt.txt**
 
 latex information according to each formula images
 
 ![image](https://user-images.githubusercontent.com/84490836/171440233-57fa5acc-f8bd-4915-96f7-d11f2ed83e5d.png)
 
 
-**tokens.txt**
+- **tokens.txt**
 
 involve 243 symbols used in math
 
