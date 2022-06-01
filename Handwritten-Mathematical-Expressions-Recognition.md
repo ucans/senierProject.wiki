@@ -67,9 +67,9 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 
 ## Training
-**train dataset** : 40000, **validation dataset** : 10000,  **test dataset** : 5000
+**train dataset** : 40000, **validation dataset** : 10000
 
-batch_size: 64, num_epochs: 50, optimizer: 'Adam', lr: 5e-4
+**batch_size**: 64, **num_epochs**: 50, **optimizer**: 'Adam', **lr**: 5e-4
 
 
 - **network**
@@ -86,21 +86,16 @@ ResNet
 
 - **graph**
 
-**symbol accuracy**
-
 ![image](https://user-images.githubusercontent.com/84490836/171447575-bcfa317d-0297-4d3d-9065-a36bffb9b61b.png)
 
-
-**sentence accuracy**
 
 ![image](https://user-images.githubusercontent.com/84490836/171447626-098afae8-7286-4108-b792-d56286b0107c.png)
 
 
-**loss accuracy**
-
 ![image](https://user-images.githubusercontent.com/84490836/171447699-6b2a3a95-13aa-4bd9-9dc1-8ddbff283b9f.png)
 
 
+ **test dataset** : 5000
 
 
 ## Installation Environment
