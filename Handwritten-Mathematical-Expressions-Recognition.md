@@ -47,16 +47,6 @@ Handwritten math symbols dataset | Kaggle
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/76080523/165264016-6703deab-5245-4c93-8da9-2d466067f694.png">
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/76080523/165264064-36f3d1e3-750c-4773-b83d-4bf2e3c65334.png">
 
-## LaTex
-
-
-We bring images provided by this site [(Online Latex Equation Editor - Sciweavers)](http://www.sciweavers.org/free-online-latex-equation-editor)
-
-
-![image](https://user-images.githubusercontent.com/76080523/145786766-a9b52a9a-58b3-42ed-8089-94c94f453302.png)
-![image](https://user-images.githubusercontent.com/76080523/145786802-f1ae5108-8889-4c83-b136-ede1a68fc8cc.png)
-
--> It outputs latex phrases as clean image files. Convert the handwritten image into a latex format with the model learned and output it back to a mathematical image.
 
 ## Installation Environment
 
