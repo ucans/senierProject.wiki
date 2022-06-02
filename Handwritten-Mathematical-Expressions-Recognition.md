@@ -171,13 +171,15 @@ flask run
 ```
 1. Make folder(name = 'uploads', 'predicts')
 
-2. download pre-trained model
+2. download pre-trained model, and locate model at senierProject folder
+-> link: https://drive.google.com/file/d/12YrTMAf1CUbL3A3mnXDZEYwgY_RFwTu8/view?usp=sharing
 
 3. Run app.py
 
 4. Access the link that appears on the console
 
 5. If you want to train, locate train_dataset at "train_Model\math_dataset"
+-> run train.py
 ```
 
 ## Presentation
