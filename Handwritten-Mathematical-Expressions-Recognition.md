@@ -104,6 +104,7 @@ ResNet
 
 ## **Evaluation**
 
+```
 test dataset: 5000 images
 
 ground truth : latex in gt.txt
@@ -113,6 +114,7 @@ ground truth : latex in gt.txt
 Symbol accuracy : 85%
 
 Sentence accuracy : 74%
+```
 
 * **wrong case**
 
