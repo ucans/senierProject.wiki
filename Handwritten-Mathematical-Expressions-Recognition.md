@@ -119,23 +119,23 @@ Sentence accuracy : 74%
 
 * **wrong case**
 
-```
+
 ![image](https://user-images.githubusercontent.com/84490836/171679500-74944281-4186-43cc-bc85-e7ce2a6ce49b.png)
 
 **predict :** = - 1 1 - 
-```
 
-```
+
+
 ![image](https://user-images.githubusercontent.com/84490836/171679798-a55fd7e2-028f-4921-a8eb-f6a4a62c2917.png)
 
 **predict :** = \frac { K \angle 0 ^ { \circ } } { \sqrt { \left( 1 - \left( w T \right) ^ { 2 } \right)......
-```
 
-```
+
+
 ![image](https://user-images.githubusercontent.com/84490836/171679830-2809e192-6cb8-4cbf-8a7a-cbb8708be4db.png)
 
 **predict :** \frac { y } { x ^ { 3 } } - \frac { x } { u } 
-```
+
 
 ## Installation Environment
 
