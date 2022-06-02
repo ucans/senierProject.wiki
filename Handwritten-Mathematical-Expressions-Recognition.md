@@ -59,7 +59,7 @@ latex information according to each formula images
 
 - **tokens.txt**
 
-involve 243 symbols used in math
+involve 245 symbols used in math
 
 ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
