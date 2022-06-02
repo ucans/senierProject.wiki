@@ -68,7 +68,12 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 
 ## Training
+
+- **dataset**
+
 **train dataset** : 40000 images, **validation dataset** : 10000 images
+
+- **hyperparameter**
 
 **batch_size**: 64, **num_epochs**: 50, **optimizer**: 'Adam', **lr**: 5e-4
 
