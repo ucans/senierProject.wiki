@@ -114,7 +114,7 @@ Symbol accuracy : 85%
 
 Sentence accuracy : 74%
 
-**wrong case**
+* **wrong case**
 
 ![image](https://user-images.githubusercontent.com/84490836/171679500-74944281-4186-43cc-bc85-e7ce2a6ce49b.png)
 
