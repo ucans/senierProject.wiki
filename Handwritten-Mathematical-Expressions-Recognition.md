@@ -80,7 +80,7 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 **Loss** : cross entropy
 
 
-- **network**
+## network
 
 ResNet
 
@@ -88,10 +88,7 @@ ResNet
 
 
 
-
-
-
-- **train result**
+## train result
 
 ![image](https://user-images.githubusercontent.com/84490836/171451205-113224db-2680-42ed-b1a7-10c039637616.png)
 
