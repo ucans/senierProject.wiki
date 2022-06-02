@@ -109,6 +109,7 @@ test dataset: 5000 images
 
 ground truth : latex in gt.txt
 
+
 **Accuracy**
 
 Symbol accuracy : 85%
