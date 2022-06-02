@@ -72,6 +72,8 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 **batch_size**: 64, **num_epochs**: 50, **optimizer**: 'Adam', **lr**: 5e-4
 
+**Loss** : cross entropy
+
 
 - **network**
 
