@@ -82,10 +82,6 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 
 ## network
 
-ResNet
-
-<img width="300" height="400" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
-
 ![image](https://user-images.githubusercontent.com/92581635/172326913-1939ec0e-a96c-421e-ae17-15114b3631c2.png)
 
 
