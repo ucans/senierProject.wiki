@@ -193,6 +193,10 @@ flask run
 -> run train.py
 ```
 
+### Server demo
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/50124028/172330967-c4b3fc6f-6f70-47a5-a13d-6dfe5564b957.gif)
+
+
 ## Presentation
 
 YouTube Link : https://youtu.be/TYapI7RWGsM
