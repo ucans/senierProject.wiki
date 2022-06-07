@@ -194,7 +194,8 @@ flask run
 ```
 
 ### Server demo
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/50124028/172330967-c4b3fc6f-6f70-47a5-a13d-6dfe5564b957.gif)
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/50124028/172332466-70f6ec36-fe73-49b7-b7c6-be972b3a4ca9.gif)
+
 
 
 ## Presentation
