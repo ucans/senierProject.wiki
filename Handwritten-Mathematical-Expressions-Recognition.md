@@ -27,6 +27,14 @@ When an equation image is introduced using latex, it is converted into a **latex
 
 <img width="995" alt="system diagram" src="https://user-images.githubusercontent.com/76080523/170022542-eca3f575-f276-44bb-92b1-978eb25bb6f7.png">
 
+## Network
+
+![image](https://user-images.githubusercontent.com/92581635/172326913-1939ec0e-a96c-421e-ae17-15114b3631c2.png)
+
+
+![image](https://user-images.githubusercontent.com/92581635/172326959-6a991dfe-d289-4a3c-91c1-f3d65c7c5dd3.png)
+
+
 
 ## Demo
 
@@ -78,15 +86,6 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 **batch_size**: 64, **num_epochs**: 50, **optimizer**: 'Adam', **lr**: 5e-4
 
 **Loss** : cross entropy
-
-
-## network
-
-![image](https://user-images.githubusercontent.com/92581635/172326913-1939ec0e-a96c-421e-ae17-15114b3631c2.png)
-
-
-![image](https://user-images.githubusercontent.com/92581635/172326959-6a991dfe-d289-4a3c-91c1-f3d65c7c5dd3.png)
-
 
 
 
