@@ -85,8 +85,10 @@ ex)0~9, +,-,*,/,lim,sin,cos,tan...
 ResNet
 
 <img width="300" height="400" alt="system diagram" src="https://user-images.githubusercontent.com/84490836/171443055-1a284fa1-fc7b-461e-9a04-e15b8cb60d68.png">
-<img width="300" height="400" alt="system diagram" src="https://user-images.githubusercontent.com/92581635/172326332-209659d8-65e0-487d-81b4-4878fabd12ac.png">
-<img width="300" height="400" alt="system diagram" src="https://user-images.githubusercontent.com/92581635/172326474-89dd4b95-e056-4d63-963a-76ff491d2b14.png">
+![image](https://user-images.githubusercontent.com/92581635/172326913-1939ec0e-a96c-421e-ae17-15114b3631c2.png)
+![image](https://user-images.githubusercontent.com/92581635/172326959-6a991dfe-d289-4a3c-91c1-f3d65c7c5dd3.png)
+
+
 
 
 ## train result
