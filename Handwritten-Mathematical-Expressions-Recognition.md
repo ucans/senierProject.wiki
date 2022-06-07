@@ -147,7 +147,7 @@ Sentence accuracy : 74%
 
 
 
-## Flask App
+## Web Server (Flask App)
 
 We use Flask App to build the web server
 
